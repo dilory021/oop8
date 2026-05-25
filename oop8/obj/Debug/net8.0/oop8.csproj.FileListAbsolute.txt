@@ -1,0 +1,14 @@
+C:\Users\User\RiderProjects\oop8\oop8\bin\Debug\net8.0\oop8.exe
+C:\Users\User\RiderProjects\oop8\oop8\bin\Debug\net8.0\oop8.deps.json
+C:\Users\User\RiderProjects\oop8\oop8\bin\Debug\net8.0\oop8.runtimeconfig.json
+C:\Users\User\RiderProjects\oop8\oop8\bin\Debug\net8.0\oop8.dll
+C:\Users\User\RiderProjects\oop8\oop8\bin\Debug\net8.0\oop8.pdb
+C:\Users\User\RiderProjects\oop8\oop8\obj\Debug\net8.0\oop8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\RiderProjects\oop8\oop8\obj\Debug\net8.0\oop8.AssemblyInfoInputs.cache
+C:\Users\User\RiderProjects\oop8\oop8\obj\Debug\net8.0\oop8.AssemblyInfo.cs
+C:\Users\User\RiderProjects\oop8\oop8\obj\Debug\net8.0\oop8.csproj.CoreCompileInputs.cache
+C:\Users\User\RiderProjects\oop8\oop8\obj\Debug\net8.0\oop8.dll
+C:\Users\User\RiderProjects\oop8\oop8\obj\Debug\net8.0\refint\oop8.dll
+C:\Users\User\RiderProjects\oop8\oop8\obj\Debug\net8.0\oop8.pdb
+C:\Users\User\RiderProjects\oop8\oop8\obj\Debug\net8.0\oop8.genruntimeconfig.cache
+C:\Users\User\RiderProjects\oop8\oop8\obj\Debug\net8.0\ref\oop8.dll
